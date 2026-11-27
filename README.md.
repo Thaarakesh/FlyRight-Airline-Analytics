@@ -1,0 +1,29 @@
+# FlyRight – Airline Reservation and Flight Delay Analytics
+
+## Project Overview
+This project analyzes airline flight data
+to study flight delays, cancellations,
+airline performance, weather conditions,
+and route performance.
+
+## Objectives
+- Analyze flight delays
+- Identify cancelled flights
+- Compare airline performance
+- Analyze weather and delays
+- Analyze flight routes
+- Study monthly flight activity
+
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- GitHub
+
+## Dataset
+The project uses a synthetic airline dataset
+for educational data analysis.
+
+## Conclusion
+The project helps explore airline delay patterns
+and flight performance using Python.
